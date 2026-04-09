@@ -1,0 +1,11 @@
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\bin\Debug\Ejemplo122.exe.config
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\bin\Debug\Ejemplo122.exe
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\bin\Debug\Ejemplo122.pdb
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.csproj.AssemblyReference.cache
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.Form1.resources
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.Properties.Resources.resources
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.csproj.GenerateResource.cache
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.csproj.CoreCompileInputs.cache
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.exe
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.pdb
+C:\Users\ojosa\OneDrive\Documentos\ProyectoSoft4\Ejemplo122\Ejemplo122\obj\Debug\Ejemplo122.exe.config
